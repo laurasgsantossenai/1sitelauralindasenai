@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+    </style>
+</head>
+<body>
+ <!-- cabeçalho -->
+    <header>
+        <h1>Bem-vindos ao exemplo de tags HTML</h1>
+    <nav>
+        <ul>
+            <li><a href="#textos">Textos</a></li>
+            <li><a href="#imagens">Imagens</a></li>
+            <li><a href="#lista">Listas</a></li>
+            <li><a href="#tabela">Tabela</a></li>
+            <li><a href="#formulario">Formulários</a></li>
+        </ul>
+    </nav>
+</header>
+<!-- main -->
+ <main>
+    <section id="textos">
+        <h2>1. Textos e estruturas</h2>
+        <p>
+            Este é um paragrafo simples com uma <strong>palavra em negrito</strong> e outra em 
+            <em>italico</em>. Tambem podemos usar <b>negrito</b> e <i>italico</i> visual.
+        </p>
+        <h3>Quebra de linha e horizontal</h3>
+        <p>Texto antes do <br>quebra de linha</p>
+        <p>Linha horizontal separando o conteúdo</p>
+        <hr>
+        <h3>exemplo de código</h3>
+        <code>&lt;div&gt;&lt;/div&gt;</code>
+    </section>
+
+    <section id="lista">
+        <h2>2. Listas</h2>
+        <h3>Lista não ordenada:</h3>
+        <ul>
+            <li>Arroz</li>
+            <li>Feijão</li>
+            <li>Nescau</li>
+        </ul>
+        <h3>Lista ordenada</h3>
+        <ol>
+            <li>Arroz</li>
+            <li>Feijão</li>
+            <li>Nescau</li>
+        </ol>
+    </section>
+    <section id="imagens">
+        <h2>3. Imagens e links</h2>
+        <p>Um link para o 
+            <a href="http://gremio.net/noticias" target="_blank"> Grêmio </a></p>
+        
+       
+        <a href="http://gremio.net/noticias" torget="_blank">
+            <img src="image.png" alt=""></a>
+            <img src="image.png" alt="">
+    </section>
+    
+    <section id="tabela">
+<h2>4. Tabelas</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Nome</th>
+            <th>Idade</th>
+            <th>Cidade</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Laura</td>
+            <td>16</td>
+            <td>Palhoça</td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td>Laura</td>
+            <td>16</td>
+            <td>Palhoça</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="3">Rodapé da tabela</td>
+        </tr>
+    </tfoot>
+</table>
+    </section>
+   
+    <section id="formulario">
+        <h2>5. Formulário</h2>
+        <form action="" method="post">
+            <label for="name">Nome:</label>
+            <input type="text" name="name" id="name"/>
+            
+            <label for="Email">Email:</label>
+            <input type="text" name="email" id="email"/>
+           
+            <input 
+            type="text" 
+            name="email" 
+            id="email"
+            placeholder="Senha"/>
+            
+            <label for="msg">Mensagem:</label>
+            <textarea name="msg" id="msg"></textarea>
+
+            <label for="city">Cidade:</label>
+            <select name="city" id="">city
+                <option value="ph">Palhoça</option>
+                <option value="sj">São josé</option>
+                <option value="floripa">Florianópolis</option>
+            </select>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+   
+    <section class="iframe">
+        <h2>6. Iframe</h2>
+        <p>Exemplo de iframe incorporando um site:</p>
+        <iframe 
+         src="https://letroso.com/pt/daily"
+         frameborder="0"
+        ></iframe>
+        </section>
+ </main>
+ <!-- rodapé -->
+    <footer>
+    <p>&copy;2025 todos os direitos reservados da @santana.lahh</p>
+</footer>
+</body>
+</html>

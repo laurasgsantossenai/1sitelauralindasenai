@@ -1,0 +1,174 @@
+/* reset */
+* {
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(255, 121, 186);
+    color: rgb(0, 0, 0);
+    line-height: 1.6;
+    margin: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* cabeçalho */
+header {
+    color: rgb(255, 203, 219);
+    background: linear-gradient(to right, #ff007f, #ff0080);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 1px 1px 1px #ffffff;
+    margin-bottom: 25px;
+}
+nav ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+}
+nav ul li a{
+    color: aliceblue;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav ul li a:hover {
+    color: rgb(0, 0, 0);
+}
+
+/* seçoes */
+section {
+    border-radius: 18px;
+    background-color: rgb(255, 207, 234);
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px;
+    padding: 15px;
+}
+
+section h2 {
+    color: rgb(255, 0, 115);
+    margin-bottom: 10px;
+}
+section p, 
+section h3 {
+    margin-bottom: 10px;
+}
+
+section hr {
+    border: none;
+    border-bottom: 2px dashed #ff0080;
+    margin-bottom: 10px;
+}
+
+section code {
+    background-color: rgb(251, 95, 181);
+    color: rgb(0, 0, 0);
+    display:block;
+    padding: 30px;
+    font-size: 1.2rem;
+    border-radius: 10px;
+}
+
+/* listas */
+section ul {
+    list-style: square inside;
+}
+section ol {
+    list-style: decimal inside;
+}
+
+/* imagens */
+#imagens{
+    display: flex;
+    flex-direction: column;
+}
+
+#imagens img {
+    max-width: 200px;
+    height: 250px;
+    margin-top: 10px;
+    transition: all 0.40s ease-in-out;
+}
+
+#imagens img:hover{
+    transform:scale(1.1);
+}
+
+/* tabelas */
+#tabela table{
+    width: 100%;
+    border: 1px solid rgb(253, 15, 90);
+    
+    border-collapse: collapse;
+}
+
+#tabela thead{
+    color: azure;
+    background-color: #ff007f;
+}
+
+#tabela th,
+#tabela td{
+    padding: 10px;
+}
+
+#tabela td{
+    text-align: center;
+}
+
+#tabela tbody{
+    text-align: center;
+    border-radius: 10px;
+}
+
+#tabela tfoot{
+    background-color: #f8abd2;
+    font-weight: bold;
+}
+
+/* formulario */
+#formulario input,
+#formulario textarea,
+#formulario select,
+#formulario button{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    border: 1px solid;
+}
+
+#formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#formulario label{
+    margin-bottom: -10px;
+}
+
+#formulario button{
+    background-color: rgb(255, 0, 140);
+    color: aliceblue;
+    font-weight: bold;
+    width: 58px;
+    cursor: pointer;
+}
+
+#formulario button:hover{
+transition: all 1s;
+background-color: rgb(238, 255, 0);
+}
+
+.iframe iframe{
+    width: 100%;
+    height: 500px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
